@@ -1,0 +1,6 @@
+{
+  "version": "1.6",
+  "versionCode": 100,
+  "zipUrl": "https://github.com/USERNAME/gproject/releases/download/v1.6/G_Project_v1_6.zip",
+  "changelog": "https://raw.githubusercontent.com/USERNAME/gproject/main/CHANGELOG.md"
+}
